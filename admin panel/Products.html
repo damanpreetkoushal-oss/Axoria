@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Manage Products</title>
+<style>
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border:1px solid #ccc;text-align:center}
+img{width:80px}
+a{padding:6px 10px;color:white;text-decoration:none}
+.edit{background:green}
+.delete{background:red}
+</style>
+</head>
+<body>
+
+<h2>All Products</h2>
+
+<table>
+<tr>
+<th>ID</th><th>Name</th><th>Price</th><th>Category</th><th>Image</th><th>Action</th>
+</tr>
+
+<tr>
+<td><?= $row['id'] ?></td>
+<td><?= $row['name'] ?></td>
+<td>₹<?= $row['price'] ?></td>
+<td><?= $row['category'] ?></td>
+<td><img src="uploads/<?= $row['image'] ?>"></td>
+<td>
+<a class="edit" href="edit_product.html?id=<?= $row['id'] ?>">Edit</a>
+<a class="delete" href="delete_product.php?id=<?= $row['id'] ?>"
+   onclick="return confirm('Are you sure?')">Delete</a>
+</td>
+</tr>
+
+</body>
+</html>

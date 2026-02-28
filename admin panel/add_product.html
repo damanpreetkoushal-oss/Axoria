@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Add Product | Admin Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+        .form-box {
+            width: 450px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        button {
+            background: #000;
+            color: #fff;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Add New Product</h2>
+    <form action="add_product.html" method="POST" enctype="multipart/form-data">
+        
+        <label>Product Name</label>
+        <input type="text" name="name" required>
+
+        <label>Price (₹)</label>
+        <input type="number" name="price" required>
+
+        <label>Category</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option value="Dress">Dress</option>
+            <option value="Denim">Denim</option>
+            <option value="Cords">Cords</option>
+            <option value="Bags">Bags</option>
+        </select>
+
+        <label>Product Image</label>
+        <input type="file" name="image" required>
+
+        <label>Description</label>
+        <textarea name="description"></textarea>
+
+        <button type="submit" name="submit">Add Product</button>
+    </form>
+</div>
+
+
+</body>
+</html>

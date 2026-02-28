@@ -1,0 +1,26 @@
+<h2>Edit Product</h2>
+
+<form action="update_product.php" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="id" value="<?= $data['id'] ?>">
+
+<input type="text" name="name" value="<?= $data['name'] ?>" required><br><br>
+<input type="number" name="price" value="<?= $data['price'] ?>" required><br><br>
+
+<select name="category">
+<option><?= $data['category'] ?></option>
+<option>Dress</option>
+<option>Denim</option>
+<option>Cords</option>
+<option>Bags</option>
+</select><br><br>
+
+<img src="uploads/<?= $data['image'] ?>" width="100"><br><br>
+<input type="file" name="image"><br><br>
+
+<textarea name="description"><?= $data['description'] ?></textarea><br><br>
+
+<button type="submit">Update</button>
+</form>
+
+</body>
+</html>
