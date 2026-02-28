@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Admin</h2>
+    <ul>
+      <ul class="sidebar-menu">
+  <li><a href="dashboard.php">Dashboard</a></li>
+  <li><a href="categories.php">Categories</a></li>
+  <li><a href="orders.php">Orders</a></li>
+  <li><a href="logout.php">Logout</a></li>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Top Bar -->
+    <header class="topbar">
+      <h1>Admin Panel</h1>
+    </header>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="content-section active">
+      <div class="cards">
+        <div class="card">Users <span>120</span></div>
+        <div class="card">Products <span>80</span></div>
+        <div class="card">Orders <span>45</span></div>
+        <div class="card">Revenue <span>₹25,000</span></div>
+      </div>
+    </section>
+
+    <!-- Users -->
+    <section id="users" class="content-section">
+      <h2>Users</h2>
+      <table>
+        <tr>
+          <th>ID</th><th>Name</th><th>Email</th>
+        </tr>
+        <tr>
+          <td>1</td><td>Rahul</td><td>rahul@gmail.com</td>
+        </tr>
+        <tr>
+          <td>2</td><td>Anjali</td><td>anjali@gmail.com</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- categories -->
+    <section id="categories" class="content-section">
+      <h2>Products</h2>
+      <button>Add Product</button>
+      <ul class="list">
+        <li>T-Shirt - ₹590</li>
+        <li>Jeans - ₹999</li>
+      </ul>
+    </section>
+
+    <!-- Orders -->
+    <section id="orders" class="content-section">
+      <h2>Orders</h2>
+      <ul class="list">
+        <li>Order #101 - Delivered</li>
+        <li>Order #102 - Pending</li>
+      </ul>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
